@@ -1,0 +1,6 @@
+<h1>Speciality details {{ spec.id }}</h1>
+<ul>
+  {% for doc in liste %}
+  <li>{{ doc.username }}</li>
+  {% endfor %}
+</ul>

@@ -1,0 +1,9 @@
+<h1>Liste des Spécialités</h1>
+<form action="{% url 'create_speciality' %}" method="get">
+  <button type="submit">Créer une spécialité</button>
+</form>
+<ul>
+  {% for spec in specialities %}
+  <li><a href="{% url 'detail_speciality' spec.pk %}">{{spec.name}}</a></li>
+  {% endfor %}
+</ul>
