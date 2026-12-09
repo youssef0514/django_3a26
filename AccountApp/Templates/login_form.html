@@ -1,0 +1,14 @@
+<h1>Connexion</h1>
+
+{% if form.errors %}
+<p>Nom d'utilisateur ou mot de passe incorrect.</p>
+{% endif %}
+
+<form method="post">
+  {% csrf_token %}
+  {{ form.as_p }}
+  {% if next %}
+  <input type="hidden" name="next" value="{{ next }}">
+  {% endif %}
+  <button type="submit">Se connecter</button>
+</form>

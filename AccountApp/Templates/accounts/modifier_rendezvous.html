@@ -1,0 +1,8 @@
+<h1>Modifier le rendez-vous</h1>
+
+<form method="post">
+  {% csrf_token %}
+  {{ form.as_p }}
+  <button type="submit">Enregistrer les modifications</button>
+  <a href="{% url 'rendezvous_patient' rendezvous.patient_id %}">Annuler</a>
+</form>
